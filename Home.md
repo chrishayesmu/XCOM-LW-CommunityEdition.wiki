@@ -6,7 +6,7 @@ This home page contains an overview of the various topics covered by the wiki fo
 
 ### General FAQs
 
-* Why is LWCE built on top of Long War 1.0?
+* [Why is LWCE built on top of Long War 1.0?](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Why-Long-War-1.0)
 * How can I contribute to LWCE?
 
 ### Long War: Community Edition technical details
