@@ -1,0 +1,21 @@
+## Welcome to the Long War: Community Edition wiki!
+
+This wiki is intended for developers working on LWCE, or people using LWCE to create mods. It is not meant for people who are just playing Long War with LWCE installed.
+
+This home page contains an overview of the various topics covered by the wiki for quick reference.
+
+### General FAQs
+
+* Why is LWCE built on top of Long War 1.0?
+* How can I contribute to LWCE?
+
+### Long War: Community Edition technical details
+
+* Architectural overview
+* When (and when not) to use bytecode patching
+* Configuration files in LWCE
+
+### Mod authorship
+
+* Getting started with modding
+* [Mod examples](https://github.com/chrishayesmu/XCOM-LW-Sample-Mods)
