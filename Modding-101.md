@@ -60,3 +60,21 @@ Like with LWCE, we're going to use symlinks to simplify the process of testing o
 
 1. Create a symlink in `XCOM_PATH/XEW/XComGame/CookedPCConsole` pointing to `UDK_PATH/UDKGame/Script/MyFirstMod.u`.
 2. In `XCOM_PATH/XEW/XComGame/Config`, open the file `DefaultLWCEMods.ini` and add the line `arrModClasses="MyFirstMod.MyMod"`. 
+
+### Trying it in-game
+
+If you try to run the game right now, you'll see an error in the game logs that looks like this:
+
+>XComLongWarCommunityEdition: LWCEModLoader: ERROR, mod's ID range is not valid and this mod will not be enabled!
+
+We skipped a setup step when creating `MyMod.uc`. You will need an [ID range](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Choosing-an-ID-range-for-your-mod#generating-your-id-range), something every mod is required to register at startup. Follow the linked steps to generate one, then open `MyMod.uc` and change the `defaultproperties` block to look like this:
+
+```
+defaultproperties
+{
+    ModFriendlyName="My Mod"
+    ModIDRange=(MinInclusive=GoGenerateARange, MaxInclusive=DoNotCopyThis)
+}
+```
+
+Build again, and your mod should now load successfully - though of course you aren't actually doing anything yet.
