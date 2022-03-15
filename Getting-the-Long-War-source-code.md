@@ -1,1 +1,7 @@
-TBD
+Let's start with the sad news: we can't give it to you. Sorry. While we have the right to reverse engineer it, and to distribute modifications of it, we don't have the right to hand out the source code to other people. (If you're from Firaxis or Pavonis and you'd like to give us that right, we're listening!)
+
+You'll need to get your own copy. We recommend using [UE Explorer](https://eliotvu.com/portfolio/view/21/ue-explorer), a free program that can turn the UPK bytecode back into UnrealScript. You will also need your own (legally purchased) copy of the game, of course.
+
+Do note that UE Explorer is general-purpose software meant to work with a lot of different games, and there are some idiosyncrasies with XCOM that it doesn't handle well. It is especially challenging because Long War is essentially a giant collection of bytecode patches, and some of those produce bytecode that the actual UDK would never output. UE Explorer has trouble understanding what's happening in those situations.
+
+For Long War specifically, the Long War team generously made their patch files [available on Nexus](https://www.nexusmods.com/xcom/mods/88?tab=files). You can download them under "Long War EW 1.0 script mod files". They aren't the same as looking at pure UnrealScript, but it can be very helpful to cross-reference these if something from UE Explorer isn't making sense.
