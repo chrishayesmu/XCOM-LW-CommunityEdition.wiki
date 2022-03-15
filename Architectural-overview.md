@@ -27,11 +27,19 @@ Notice that we only have a single step involving bytecode modification, and in o
 
 ## Extending our control
 
+<table>
+  <thead>
+    <tr>
+      <td align="left">
+        :memo: If you're not interested in dealing with native classes, or your focus is mostly on the strategy game, feel free to skip ahead.
+      </td>
+    </tr>
+  </thead>
+</table>
+
 Note that we said we have *near*-total control of the object hierarchy. The solution above works extremely well on the strategy layer, but only moderately well on the tactical layer. The reason is because the tactical layer makes much more extensive use of [native classes](https://docs.unrealengine.com/udk/Three/UnrealScriptClasses.html#Class%20Specifiers). UE3's native classes are partially or fully written in C++, and are baked into the game's `exe` file, not the UPKs. 
 
 ### Working with native classes
-
->:memo: If you're not interested in dealing with native classes, or your focus is mostly on the strategy game, feel free to skip ahead.
 
 Native classes have a few rules that we need to understand for LWCE.
 
