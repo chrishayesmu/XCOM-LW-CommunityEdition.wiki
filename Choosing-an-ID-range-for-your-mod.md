@@ -16,16 +16,19 @@ LWCE rewrites a lot of the game in order to use integer types instead in as many
 
 When we refer to IDs throughout LWCE, we mean these integer IDs, which are used in place of XCOM's enum-based IDs. Every single system which uses identifiers should follow this article. That means technologies, Foundry projects, items, characters, perks, abilities - you name it. 
 
-## How do mods pick an ID range?
+## ID range rules
 
 Even with such a large space to work in, conflicts are possible if there's no system for partitioning the space. Mods are therefore responsible for choosing an ID space according to the following:
 
-1. IDs are assigned in blocks of 10,000 elements.
+1. ID ranges are assigned in blocks of 10,000 elements.
 2. Negative ID values are disallowed.
 3. All IDs from 0 to 99999, inclusive, are reserved for LWCE.
 4. All IDs from 2,147,000,000 to 2,147,483,647, inclusive, are reserved for LWCE.
-5. Of the remaining 214k ID blocks, modders should choose a block for themselves using a random number generator, rolling from 10 to 214,599. This number is your **block prefix**. Multiply it by 10000 to get the first ID in your block.
-6. If for some reason a single block isn't large enough for a mod, mods should extend into the next contiguous block. (Ex: if your block is 1000000 to 1009999, you would extend into 1010000 to 1019999.)
+5. If for some reason a single block isn't large enough for a mod, mods should extend into the next contiguous block. (Ex: if your block is 1000000 to 1009999, you would extend into 1010000 to 1019999.) You should only violate this if you are aware of a mod that this would conflict with.
+
+## Generating your ID range
+
+Following the rules above, there are 214k valid ID ranges to choose from. Modders should choose a block for themselves using a random number generator, rolling from 10 to 214,599. This number is your **block prefix**. Multiply it by 10000 to get the first ID in your block.
 
 As an example, suppose a random number generator gives you the block prefix **146339**. Then your block extends from 14,633,900,000 to 14,633,909,999.
 
