@@ -29,6 +29,27 @@ Notice that we only have a single step involving bytecode modification, and in o
 
 Note that we said we have *near*-total control of the object hierarchy. The solution above works extremely well on the strategy layer, but only moderately well on the tactical layer. The reason is because the tactical layer makes much more extensive use of [native classes](https://docs.unrealengine.com/udk/Three/UnrealScriptClasses.html#Class%20Specifiers). UE3's native classes are partially or fully written in C++, and are baked into the game's `exe` file, not the UPKs. 
 
+### Working with native classes
+
+>:memo: If you're not interested in dealing with native classes, or your focus is mostly on the strategy game, feel free to skip ahead.
+
+Native classes have a few rules that we need to understand for LWCE.
+
+1. Individual functions in native classes can be non-native or native. The non-native ones are in the UPK; native ones are in the `exe`. 
+2. LWCE cannot add new native classes.
+3. LWCE **can** subclass existing native classes, though we cannot write any native code.
+4. LWCE **can** override functions declared `native` with new versions that are non-native, but things get weird.
+
+Like many environments, UE3 supports dynamic dispatch using [**virtual tables**](https://en.wikipedia.org/wiki/Virtual_method_table) or **vtables**. Each virtual function (meaning overridable; in UE's case, not `final` or `static`) in a class has an entry in the vtable. If a child class overrides that function, the corresponding vtable entry is updated to point to the child function. Otherwise, it still points at the original function.
+
+Where things get tricky is that UE has both native and non-native vtables. Native vtables are used when one native function calls another. In any other case, the non-native vtable is used. **LWCE cannot modify native vtables in any way.** 
+
+For a concrete example, let's look at `XGUnitNativeBase`. This has a native function called `AddWeaponAbilities` that we would like to override, in order to use our own custom weapon struct. We can see that `AddWeaponAbilities` is called in two different places in UnrealScript, but harder to see is that it is *also* called from a native function, `XGUnitNativeBase.BuildAbilities`. If we simply override `XGUnitNativeBase.AddWeaponAbilities` in a subclass, what we'll see is that the two UnrealScript locations call our new version successfully, but the native one does not. The native vtable still points to the original native function! Our override effectively doesn't exist within native code.
+
+With our inability to modify the native vtable, and the fact that any native-to-native call will use that vtable, we only have one path forward. If we really want to override `AddWeaponAbilities`, we need to find every native function that calls it, and rewrite them in UnrealScript so they use the non-native vtable. But even that isn't enough - we have to do this recursively, climbing the call hierarchy at each step until we finally break out of the native code and back into UnrealScript.
+
+This probably sounds like an extremely painful and laborious process. Let us assure you, it is. Don't do it unless you really, truly need to.
+
 ---
 ### Footnotes
 
