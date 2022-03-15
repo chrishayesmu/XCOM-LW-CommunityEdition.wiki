@@ -50,7 +50,7 @@ Note that mutators can only be passed strings. If a function has a short argumen
 
 ### In-place code modification
 
-**When:** As an absolute last resort.
+**When:** As an absolute last resort. Pull requests utilizing this technique will be heavily scrutinized. It's best to open an issue to discuss alternatives if you think you're going to need this.
 
 **Why:** If you can't replace the class, and the function's arguments are too complex for mutator replacement, you may need to modify the code in-place.
 
