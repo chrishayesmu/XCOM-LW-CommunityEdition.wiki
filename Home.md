@@ -11,7 +11,7 @@ This home page contains an overview of the various topics covered by the wiki fo
 
 ### Long War: Community Edition technical details
 
-* Architectural overview
+* [Architectural overview](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Architectural-overview)
 * When (and when not) to use bytecode patching
 * Configuration files in LWCE
 
