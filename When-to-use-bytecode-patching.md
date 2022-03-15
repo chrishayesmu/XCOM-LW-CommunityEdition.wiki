@@ -37,3 +37,21 @@ UIMissionControl_AlertBase
 If we want to change a function in `UIMissionControl_AlertBase`, we have to subclass all of these, and replace all of the points where those subclasses are used. This is annoying, but still much more maintainable than doing bytecode modification. Read about [extensions and generators](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Extension-classes-and-generator-macros) to ease the pain of this process.
 
 ## How to use bytecode patching
+
+### Inserting mutators
+
+**When:** To replace an existing function.
+
+**Why:** Since the base XCOM UPKs have no knowledge of the LWCE UPK, we can't insert direct calls to our classes. (`DynamicLoadObject` can do this for classes, but there's no equivalent for calling static functions.) Instead, we use the mutator functionality of UE3 to indirectly call LWCE.
+
+**How:** Use a bytecode patch to insert a call to `Mutate` in place of the original function. Then, update [LWCEBaseMutator](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/blob/master/Src/XComLongWarCommunityEdition/Classes/LWCEBaseMutator.uc) to intercept the new Mutate call, and reroute it to the appropriate [extension class](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Extension-classes-and-generator-macros). 
+
+Note that mutators can only be passed strings. If a function has a short argument list of serializable types, that can be sufficient. Otherwise, you may have to get creative, such as how [`XComUnitPawn.TakeDirectDamage`](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/blob/ff8305f30770d96e2df3fb63acd5e9b2a63101dd/Src/XComLongWarCommunityEdition/Classes/LWCEBaseMutator.uc#L115) uses an unneeded field to pass a struct around.
+
+### In-place code modification
+
+**When:** As an absolute last resort.
+
+**Why:** If you can't replace the class, and the function's arguments are too complex for mutator replacement, you may need to modify the code in-place.
+
+**How:** As with any traditional bytecode patch. The typical technique is to write your desired function in a class somewhere, compile it, extract the bytecode using UPKUtils, and then change the patch headers to match the real object you're trying to modify. You may need to slightly modify the bytecode to match the real location as well. See our changes to [XComOnlineEventMgr.FillInHeaderForSave](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/blob/088cde5d2b740aea19426cc456ca10d8c6a71aea/Patches/XComGame_Overrides.upatch#L59) for an example.
