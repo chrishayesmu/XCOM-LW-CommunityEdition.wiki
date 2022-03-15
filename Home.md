@@ -19,5 +19,6 @@ This home page contains an overview of the various topics covered by the wiki fo
 ### Mod authorship
 
 * [Getting started with modding](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Modding-101)
+* [Next steps in modding](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Modding-102)
 * [Choosing an ID range for your mod](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Choosing-an-ID-range-for-your-mod)
-* [Mod examples](https://github.com/chrishayesmu/XCOM-LW-Sample-Mods)
+* [Sample mods](https://github.com/chrishayesmu/XCOM-LW-Sample-Mods)
