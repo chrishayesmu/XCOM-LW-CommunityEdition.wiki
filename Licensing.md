@@ -1,1 +1,3 @@
 With any open source project on GitHub, one big question is, how is this project licensed? What am I allowed to do with it?
+
+The simple - and unsatisfying - answer is, there is no explicit license for LWCE. We would *love* to give a quick and easy answer to this question, with a traditional `LICENSE.md` using an existing license. The problem is, LWCE is built on top of XCOM: Enemy Within and Long War 1.0, and it uses code reverse engineered from both of those.
