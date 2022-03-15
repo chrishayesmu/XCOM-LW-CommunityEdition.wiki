@@ -9,4 +9,4 @@ XCOM can be broadly split into the **tactical game**, **strategy game**, and **s
 1. The tactical game and the strategy game are, in many ways, two different games, with some glue in the middle to make them work together<sup><a href="#footnote-1">1</a></sup>.
 2. The tactical game cannot access any classes which are declared in the strategy game.
 
-<span id="footnote-1">1</span>: If you're interested in why this might be, check out Polygon's article [The Making of XCOM's Jake Solomon](https://www.polygon.com/features/2013/1/31/3928710/making-of-xcoms-jake-solomon-firaxis-sid-meier) for a glimpse of the development process.
+<span name="footnote-1">1</span>: If you're interested in why this might be, check out Polygon's article [The Making of XCOM's Jake Solomon](https://www.polygon.com/features/2013/1/31/3928710/making-of-xcoms-jake-solomon-firaxis-sid-meier) for a glimpse of the development process.
