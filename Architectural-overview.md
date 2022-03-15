@@ -15,7 +15,7 @@ Nearly everything happening in game occurs downstream of these `GameInfo` classe
 
 ## Hijacking XCOM with LWCE
 
-Traditional modding techniques involve **bytecode modification**. Using tools such as [UPKUtils](https://www.nexusmods.com/xcom/mods/448), you can extract the bytecode for a function, modify it, and re-insert it into the game UPKs. This is powerful, but very annoying to work with, and it does not play nice with multiple mods that want to work with the same function.
+Traditional modding techniques involve **bytecode modification**. Using tools such as [UPKUtils](https://www.nexusmods.com/xcom/mods/448), you can extract the bytecode for a function, modify it, and re-insert it into the game UPKs. This is powerful, but very annoying to work with, and it does not play nice with multiple mods that want to work with the same function. There are also some limits to that power; you can't add completely new fields or functions to classes, for example.
 
 By combining bytecode modification with the info we've learned above regarding `GameInfo` classes, we can see an approach that is utilized heavily in LWCE:
 
@@ -25,7 +25,9 @@ By combining bytecode modification with the info we've learned above regarding `
 
 Notice that we only have a single step involving bytecode modification, and in only a few places - in fact for XCOM, it's only one place! From that single modification, we insert all of our own `GameInfo` classes, and take near-total control of the object hierarchy. From that point on, we're just writing UnrealScript, the same as if we were on the team at Firaxis ourselves.
 
+## Extending our control
 
+Note that we said we have *near*-total control of the object hierarchy. The solution above works extremely well on the strategy layer, but only moderately well on the tactical layer. The reason is because the tactical layer makes much more extensive use of [native classes](https://docs.unrealengine.com/udk/Three/UnrealScriptClasses.html#Class%20Specifiers). UE3's native classes are partially or fully written in C++, and are baked into the game's `exe` file, not the UPKs. 
 
 ---
 ### Footnotes
