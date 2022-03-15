@@ -77,4 +77,4 @@ defaultproperties
 }
 ```
 
-Build again, and your mod should now load successfully - though of course you aren't actually doing anything yet.
+Build again, and your mod should now load successfully - though of course you aren't actually doing anything yet. Head on over to [Modding 102](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Modding-102) to add some behavior to your new mod.
