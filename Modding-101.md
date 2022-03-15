@@ -34,8 +34,29 @@ defaultproperties
 }
 ```
 
+### Building with the UDK
+
 Next we're going to configure our mod with the UDK, similar to setting up LWCE above. In these instructions, `MOD_HOME` is the path to the topmost folder in the hierarchy above.
 
 1. Create a symlink in `UDK_PATH/Development/Src` pointing to `MOD_HOME/Src`.
 2. Open `UDK_PATH/UDKGame/Config/DefaultEngine.ini` in a text editor. In the section with `EditPackages`, add the line `+EditPackages=MyFirstMod` to the end of the group (it has to be after the line for LWCE or your builds will fail).
-3. Create the file 
+3. Run `UDK_PATH/Binaries/Win32/UDK.exe make` and verify that the build succeeds.
+
+If your build succeeded, then in `UDK_PATH/UDKGame/Script`, you will see a file called `MyFirstMod.u`.
+
+### Connecting your mod to the game
+
+<table>
+  <thead>
+    <tr>
+      <td align="left">
+        :memo: If you're planning on contributing to Long War: Community Edition, when you reach step #2 below, please delete the .ini file symlink and use a local .ini file instead. Otherwise you may accidentally send a pull request that has your personal mod list in it.
+      </td>
+    </tr>
+  </thead>
+</table>
+
+Like with LWCE, we're going to use symlinks to simplify the process of testing our mod. Since we don't have any config or localization files yet, this is pretty easy.
+
+1. Create a symlink in `XCOM_PATH/XEW/XComGame/CookedPCConsole` pointing to `UDK_PATH/UDKGame/Script/MyFirstMod.u`.
+2. In `XCOM_PATH/XEW/XComGame/Config`, open the file `DefaultLWCEMods.ini` and add the line `arrModClasses="MyFirstMod.MyFirstMod"`. 
