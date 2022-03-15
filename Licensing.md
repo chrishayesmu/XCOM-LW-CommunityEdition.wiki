@@ -1,0 +1,1 @@
+With any open source project on GitHub, one big question is, how is this project licensed? What am I allowed to do with it?
