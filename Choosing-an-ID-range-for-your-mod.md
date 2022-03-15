@@ -10,7 +10,9 @@
   </thead>
 </table>
 
-## What
+## What IDs are we talking about?
+
+## How do mods pick an ID range?
 
 Even with such a large space to work in, conflicts are possible if there's no system for partitioning the space. Mods are therefore responsible for choosing an ID space according to the following:
 
