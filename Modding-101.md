@@ -15,22 +15,22 @@ MyFirstMod/
 |---> Src/
          |---> MyFirstMod/
                   |---> Classes/    
-                           |---> MyFirstMod.uc
+                           |---> MyMod.uc
 ```
 
-In `MyFirstMod.uc`, we're just going to put something very basic for right now; enough to compile but not enough to run in-game. Copy this into the file:
+In `MyMod.uc`, we're just going to put something very basic for right now; enough to compile but not enough to run in-game. Copy this into the file:
 
 ```
-class MyFirstMod extends LWCEModBase;
+class MyMod extends LWCEModBase;
 
 function OnModLoaded()
 {
-    LogInternal("MyFirstMod loaded");
+    LogInternal("MyMod loaded");
 }
 
 defaultproperties
 {
-    ModFriendlyName="My First Mod"
+    ModFriendlyName="My Mod"
 }
 ```
 
@@ -59,4 +59,4 @@ If your build succeeded, then in `UDK_PATH/UDKGame/Script`, you will see a file 
 Like with LWCE, we're going to use symlinks to simplify the process of testing our mod. Since we don't have any config or localization files yet, this is pretty easy.
 
 1. Create a symlink in `XCOM_PATH/XEW/XComGame/CookedPCConsole` pointing to `UDK_PATH/UDKGame/Script/MyFirstMod.u`.
-2. In `XCOM_PATH/XEW/XComGame/Config`, open the file `DefaultLWCEMods.ini` and add the line `arrModClasses="MyFirstMod.MyFirstMod"`. 
+2. In `XCOM_PATH/XEW/XComGame/Config`, open the file `DefaultLWCEMods.ini` and add the line `arrModClasses="MyFirstMod.MyMod"`. 
