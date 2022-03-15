@@ -7,3 +7,7 @@ The main way that mods interact with the game is by responding to events fired t
 When adding an event listener, simply make your own class that extends `LWCEStrategyListener` or `LWCETacticalListener`, then provide that class in the `defaultproperties` block of your `LWCEModBase` main class. LWCE will handle instantiating your listeners as appropriate.
 
 **Note:** for now, listeners are not persisted in save data, nor across the strategy-tactical transition. Persistence for mods will be tackled in future updates.
+
+## Spawning actors
+
+While event listeners are the typical way to interact with the game, the fact is that you're loaded into the engine, and that gives you a lot of power. You can use `Actor.Spawn` and just start adding actors to the level if you want. Of course, some actors need to be spawned in special ways; for example, units should be spawned using `XGPlayer.SpawnUnit`, or they won't have AI or be controllable by the player. Still, this gives you access to do a lot.
