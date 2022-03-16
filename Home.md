@@ -1,6 +1,6 @@
 ## Welcome to the Long War: Community Edition wiki!
 
-This wiki is intended for developers working on LWCE, or people using LWCE to create mods. It is not meant for people who are just playing Long War with LWCE installed.
+This wiki is intended for developers working on LWCE, or people using LWCE to create mods. It is not meant for people who are just playing Long War with LWCE installed, unless you're looking for [screenshots of the game](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Screenshots).
 
 This home page contains an overview of the various topics covered by the wiki for quick reference.
 
