@@ -2,7 +2,7 @@ Interested in helping with Long War: Community Edition? Here are some of the way
 
 # As a LWCE developer
 
-Contribution guidelines TBD
+Contributions to LWCE are extremely welcome. Right now, LWCE contains a proof-of-concept of many things, but we haven't been able to fully complete many of these different branches. 
 
 # As a mod author
 
