@@ -8,9 +8,11 @@ Dynamic lighting on weapons, projectiles, and more.
 
 # New modding APIs
 
+![Screenshot showing several added research technologies](https://user-images.githubusercontent.com/2101113/158627702-0aa1f112-f0a9-4b73-9904-ea5e9957fe42.png)
+
 ![Screenshot of a new "Repair Flight Computer" option in Engineering](https://user-images.githubusercontent.com/2101113/158505938-008c3f11-2424-433e-bfa4-0a0e64f3f0f9.png)
 
-Modding APIs allow for the addition of new item projects.
+Modding APIs allow for the addition of new technologies, Foundry projects, item projects, and more.
 
 # Quality of Life features
 
