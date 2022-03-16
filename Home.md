@@ -10,6 +10,7 @@ This home page contains an overview of the various topics covered by the wiki fo
 * [How can I contribute to LWCE?](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Contributing)
 * [How is LWCE licensed?](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Licensing)
 * [How do I get the Long War source code?](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Getting-the-Long-War-source-code)
+* [Screenshots of LWCE](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Screenshots)
 
 ### Long War: Community Edition technical details
 
