@@ -2,6 +2,8 @@
 
 ![Screenshot of a Mechtoid shooting a soldier on a rainy street](https://user-images.githubusercontent.com/2101113/158505302-4288e0b5-5faa-4df7-9af8-21508c91bcba.jpg)
 
+![Screenshot of a Drone with a light projecting from its engine](https://user-images.githubusercontent.com/2101113/158725107-2dcb9afa-e052-41b7-8a7f-e02c8c09a9bd.png)
+
 ![Screenshot of a Meld canister casting a light on a nearby wall](https://user-images.githubusercontent.com/2101113/158527952-6ad639b2-92ab-4e6c-aaeb-41544ab52bae.jpg)
 
 Dynamic lighting on weapons, projectiles, and more.
