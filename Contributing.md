@@ -4,6 +4,8 @@ Interested in helping with Long War: Community Edition? Here are some of the way
 
 Contributions to LWCE are extremely welcome. Right now, LWCE contains a proof-of-concept of many things, but we haven't been able to fully complete many of these different branches. If you're interested in helping out, the best way is to [go look at our open issues](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/issues) for something to do. Of course, not everything that needs to be done has an issue yet, so feel free to open more as needed.
 
+There are also quite a few `TODO` comments scattered throughout LWCE. Feel free to grab these, but if they aren't quick fixes, open an issue so that can be tracked.
+
 Full contribution guidelines are still WIP, but follow these basic rules:
 
 1. Don't work on something that's already assigned to someone else, and don't start working on something unassigned without commenting on the corresponding issue. No one wants to have all their work wasted.
