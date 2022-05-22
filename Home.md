@@ -25,3 +25,12 @@ This home page contains an overview of the various topics covered by the wiki fo
 * [Modding best practices](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Modding-best-practices)
 * [Choosing an ID range for your mod](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Choosing-an-ID-range-for-your-mod)
 * [Sample mods](https://github.com/chrishayesmu/XCOM-LW-Sample-Mods)
+
+### Content modding
+
+* Setting up your UDK
+* Principles of content modding
+* Specifics by content type
+  * Helmets/hair
+  * Armor
+  * Weapons
