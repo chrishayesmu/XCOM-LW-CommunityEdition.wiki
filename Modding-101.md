@@ -1,5 +1,7 @@
 ## Setting up your environment
 
+You will need UDK version 8916, conveniently available from [the Nexus](https://www.nexusmods.com/xcom/mods/485). Do not use any other version.
+
 ### Building against Long War: Community Edition
 
 At this time, there are no stubs to build against for Long War: Community Edition. That means that if you want to build mods for LWCE, you need to actually build LWCE itself, too. You can learn how from [the README](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition#building-lwce-locally). We promise, it's not too hard.
