@@ -1,3 +1,7 @@
+# WARNING! Contents subject to change!
+
+All of this was written for an earlier mod loading system, before we learned how to load mods in a style similar to XCOM 2. It is therefore highly subject to change, as we will be rewriting the mod framework to better work with the new mod loading system.
+
 ## Setting up your environment
 
 You will need UDK version 8916, conveniently available from [the Nexus](https://www.nexusmods.com/xcom/mods/485). Do not use any other version.
@@ -13,6 +17,7 @@ Once you're able to build LWCE, you can make a package for your mod. Start by ma
 ```
 MyFirstMod/
 |---> Config/
+|---> Content/
 |---> Localization/
 |---> Src/
          |---> MyFirstMod/
