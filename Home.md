@@ -31,7 +31,7 @@ This home page contains an overview of the various topics covered by the wiki fo
 * [Initial setup](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Content-modding:-Initial-setup)
 * [Principles of content modding](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Principles-of-content-modding)
 * Specifics by content type
-  * Helmets/hair
-  * Armor
+  * [Helmets/armor](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Content-modding:-helmets-and-armor) 
+  * Hair
   * Weapons
 * [Loading your cosmetics in-game](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Loading-your-cosmetics-in-game)
