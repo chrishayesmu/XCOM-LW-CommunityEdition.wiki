@@ -11,3 +11,9 @@ The crucial trick is that, when a package says it imports `Engine.SkeletalMesh`,
 Of course, the import is only half the journey. Once the class is identified, the engine will deserialize the object contents to match the class definition. If the definition used in the original `Engine.upk` and the substitute don't match, some strange behavior will result, with the most likely outcome being an immediate crash-to-desktop. (Only the class fields are a factor for this; functions, states, etc aren't serialized and don't matter.)
 
 Luckily, getting the class definitions is extremely easy when you have [decompiled the game source](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Getting-the-Long-War-source-code). This is all we've done for Long War: Community Edition - taken a few of the content classes, compiled their basic class definitions identically to XCOM, saved the result as `XComGame.u`, and loaded that into the UPK. Everything else just works.
+
+## Making it work smoothly
+
+Okay, the above isn't *all* we've done for LWCE. While the above technique will load content into UE3 just fine, XCOM was built with certain expectations - material names and parameters, skeletal mesh bones and sockets, etc. If you aren't following these expectations, your content may still fail to appear in the game, even though the engine is totally fine with it.
+
+Getting past this barrier required some reverse engineering, and that process is still only done for limited cosmetics. For details, check the wiki page for the type of content you're interested in modding. If there isn't a page, well, you might be the first one to try that content type - let us know what you find.
