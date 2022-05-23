@@ -17,3 +17,5 @@ Luckily, getting the class definitions is extremely easy when you have [decompil
 Okay, the above isn't *all* we've done for LWCE. While the above technique will load content into UE3 just fine, XCOM was built with certain expectations - material names and parameters, skeletal mesh bones and sockets, etc. If you aren't following these expectations, your content may still fail to appear in the game, even though the engine is totally fine with it.
 
 Getting past this barrier required some reverse engineering, and that process is still only done for limited cosmetics. For details, check the wiki page for the type of content you're interested in modding. If there isn't a page, well, you might be the first one to try that content type - let us know what you find.
+
+For cosmetics where we have done this reverse engineering already, you can find the results of that in the `LongWarCommunityEdition.upk` file which you downloaded as part of the UPK setup.
