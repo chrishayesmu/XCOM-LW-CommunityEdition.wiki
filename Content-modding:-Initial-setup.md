@@ -9,6 +9,14 @@ You will need:
 * (If adding meshes) Modeling software, such as [Blender](https://www.blender.org/) or [3ds Max](https://www.autodesk.com/products/3ds-max/overview)
   * Your modeling software must be able to export in the FBX2012 binary format. Newer versions of Blender don't support this, but there's a (paid) addon called [Better Fbx Importer & Exporter](https://blendermarket.com/products/better-fbx-importer--exporter) which can do the job.
 
+# READ THIS: If you are modding both scripts and content
+
+At this time, we have figured out how to set up the UDK to build scripts in a way that's compatible with XCOM, and we have figured out how to build content that's compatible with XCOM. What we **don't** know how to do yet is set up a UDK that can do both at the same time. Because both methods rely on `XComGame.u`, and the `XComGame.u` that's used for each purpose is significantly different, you can't do both at once.
+
+The recommended solution is to have two installations of Unreal Editor 3, one set up for content modding, and one for scripts. This is cumbersome and somewhat confusing at times, but it's the best we've found yet. (You could also keep one installation and switch its setup as-needed, if you prefer.)
+
+If anyone finds a way to unify these, please [let us know](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/issues).
+
 # Setting up the Unreal Editor
 
 It takes only a few steps to set up your UDK to load the XCOM classes. All paths below are within the folder where you installed the UDK.
