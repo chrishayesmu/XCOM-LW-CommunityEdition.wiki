@@ -11,7 +11,7 @@ You will need:
 
 # Setting up the Unreal Editor
 
-It takes only a couple of steps to set up your UDK to load the XCOM classes. All paths below are within the folder where you installed the UDK.
+It takes only a few steps to set up your UDK to load the XCOM classes. All paths below are within the folder where you installed the UDK.
 
 1. Move the downloaded `LongWarCommunityEdition.upk` to `UDKGame/Content`.
 2. Move the downloaded `XComGame.u` to `UDKGame/Script`.
