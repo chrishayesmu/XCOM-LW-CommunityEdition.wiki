@@ -29,7 +29,7 @@ This home page contains an overview of the various topics covered by the wiki fo
 ### Content modding
 
 * [Initial setup](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Content-modding:-Initial-setup)
-* Principles of content modding
+* [Principles of content modding](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Principles-of-content-modding)
 * Specifics by content type
   * Helmets/hair
   * Armor
