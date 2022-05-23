@@ -1,6 +1,6 @@
 # How it works
 
-Long War: Community Edition doesn't actually do very much to enable content modding. The only significant change in LWCE is modifying the game exe to enable compiling new materials at runtime. Aside from that, the only trick is [setting up the UDK] in such a way that content you create matches the general structure of content that shipped with XCOM: Enemy Unknown.
+Long War: Community Edition doesn't actually do very much to enable content modding. The only significant change in LWCE is modifying the game exe to enable compiling new materials at runtime. Aside from that, the only trick is [setting up the UDK](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Content-modding:-Initial-setup) in such a way that content you create matches the general structure of content that shipped with XCOM: Enemy Unknown.
 
 ## Tricking UE3
 
