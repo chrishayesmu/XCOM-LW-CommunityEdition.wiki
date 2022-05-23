@@ -18,7 +18,7 @@ This home page contains an overview of the various topics covered by the wiki fo
 * [When (and when not) to use bytecode patching](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/When-to-use-bytecode-patching)
 * Configuration files in LWCE
 
-### Mod authorship
+### Script-based modding
 
 * [Getting started with modding](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Modding-101)
 * [Next steps in modding](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Modding-102)
