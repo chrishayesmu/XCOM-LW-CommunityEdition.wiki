@@ -34,3 +34,4 @@ This home page contains an overview of the various topics covered by the wiki fo
   * Helmets/hair
   * Armor
   * Weapons
+* [Loading your cosmetics in-game](https://github.com/chrishayesmu/XCOM-LW-CommunityEdition/wiki/Loading-your-cosmetics-in-game)
