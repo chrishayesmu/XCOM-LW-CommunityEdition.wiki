@@ -19,13 +19,19 @@ After creating your MIC, the following parameters will be available to you:
 | Parameter | Type |  Meaning | Notes |
 | --------- | ---- | ------- | ----- |
 | Diffuse | Texture2D | The [diffuse color](https://docs.unrealengine.com/udk/Three/MaterialsAndTexturesHome.html) texture for the object.
-| Normal | Texture2D | The object's normal map.
-| Spc_Ems_Ref_Opc | Texture2D | Nominally the specular texture, but how this input is used depends on several other parameters. See below for details.
-| EmsValue | Scalar | The emissive power of the object. This is multiplied by values in the green channel of `Spc_Ems_Ref_Opc`.
-| Reflection_Intensity | Scalar | TBD
-| Tinted? | Boolean | | Overridden by `2 Color Tinted?` if set.
-| 2 Color Tinted? | Boolean | |
+| Normal | Texture2D | The object's normal map. | Must be imported with Compression Settings set to `TC_Normalmap`.
+| Spc_Ems_Ref_Opc | Texture2D | Short for **Specular, Emissive, Reflective, Opacity**, corresponding to the RGBA channels respectively. Note that each channel has various uses that don't fully match their names. See below for details.
+| EmsValue | Scalar | The emissive power of the object. This is multiplied by the green channel of `Spc_Ems_Ref_Opc`.
+| Reflection_Intensity | Scalar | Not entirely clear. Seems to be used to create a sort of Meld-like effect. Recommended to leave at 0.0 for general use.
+| Tinted? | Boolean | If true, this object uses the `CMOD` parameter to apply primary armor tinting. | Overridden by `2 Color Tinted?` if set.
+| 2 Color Tinted? | Boolean | If true, this object uses both the `CMOD` and `CMODB` parameters to apply primary and secondary armor tinting, respectively. |
 
 ## Mesh/bones/sockets
 
 ## Textures
+
+### Diffuse
+
+### Normal
+
+### Spc_Ems_Ref_Opc
